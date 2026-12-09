@@ -156,7 +156,23 @@ export default function App() {
                   MShop connects customers with nearby grocery stores, kirana shops, and restaurants with Cash on Delivery and order tracking—while giving merchants the built-in M-Shop Seller Dashboard to manage orders, products, and shop settings.
                 </p>
 
-                <div className="flex flex-wrap items-center gap-3.5 pt-2">
+                {/* Bilingual Shop Owner Registration & Delivery Range Highlight */}
+                <div className="rounded-xl border border-[#D4E2D9] bg-white p-4 sm:p-5 space-y-3 max-w-xl">
+                  <p className="text-xs font-semibold text-[#167A3A]">
+                    For Shop Owners · दुकान मालिकों के लिए
+                  </p>
+                  <p className="text-sm leading-relaxed text-[#121A15]">
+                    Shop owners can register their shop on MShop and set their delivery location range. Once registered, your shop automatically becomes visible to nearby customers across the entire area you deliver to.
+                  </p>
+                  <p
+                    lang="hi"
+                    className="pt-3 border-t border-[#E8F0EB] text-sm leading-relaxed text-[#2C3A32]"
+                  >
+                    कोई भी शॉप ओनर MShop ऐप पर अपनी शॉप रजिस्टर कर सकता है और अपनी डिलीवरी लोकेशन की रेंज सेट कर सकता है। रजिस्ट्रेशन के बाद आपकी शॉप उसके आसपास के उस पूरे एरिया में ग्राहकों को दिखने लगेगी जहाँ-जहाँ तक आपकी डिलीवरी रेंज होगी।
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-3.5 pt-1">
                   <PlayStoreButton
                     variant="primary"
                     sublabel="Get it on"
