@@ -1,0 +1,6 @@
+{
+  "name": "MShop — Android App Showcase",
+  "description": "Official showcase for MShop (M-Shop), an Android app on Google Play for nearby local shopping, restaurant discovery, order tracking, and seller store management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
